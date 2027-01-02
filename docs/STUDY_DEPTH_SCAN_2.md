@@ -502,3 +502,48 @@ Barbarossa, Market Garden, the first Arakan, Meiktila–Mandalay and Rangoon 194
   - the losses of the pursuit;
   - his judgement of what Dracula saved.
 - **Not used.** The HyperWar copy of Monograph No. 132 ends at its page 90, before its chapter on the fall of Rangoon. The Indian official history of the reconquest of Burma is lending-only, so the first Arakan still has no Japanese account of its own.
+
+## U2, done
+
+Aboukir 1799, Zurich 1799, Eckmühl, Badajoz 1812, Burgos 1812 and the Berezina. Each now cites at least six sources, including at least four books. The six studies grow from 5,281 to 9,721 words, with no section under 45 words.
+
+| Study        | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------ | --------------------- | -------------------- | --------------------- |
+| Aboukir 1799 | 7 / 1                 | 10 / 4               | 758 → 1,588           |
+| Zurich 1799  | 5 / 3                 | 6 / 4                | 860 → 1,461           |
+| Eckmühl      | 4 / 2                 | 6 / 4                | 979 → 1,791           |
+| Badajoz 1812 | 4 / 3                 | 7 / 6                | 958 → 1,683           |
+| Burgos 1812  | 4 / 3                 | 6 / 5                | 964 → 1,594           |
+| Berezina     | 5 / 2                 | 8 / 5                | 762 → 1,604           |
+
+- **Aboukir 1799.** Three sources already in the Egypt studies:
+  - Bourrienne (pp. 209–211) gives the despatch at the pyramids, the night's orders, the march and the Frankfort gazette.
+  - Sidney Smith's letter to Nelson of 2 August and his list of causes of the defeat, printed by Barrow (pp. 362–368), give the view from the fleet: five thousand Turks, not fifteen, the imperfect lines, the cavalry over the works and the fall of the castle on the seventh day.
+  - Al-Jabarti, in Cardin's French translation (pp. 125–128), gives the news as it reached Cairo, the arrests of the quarter sheikhs and the prisoners' return.
+- **Zurich 1799.** Spalding's _Suvoroff_ (pp. 186–213) gives the Russian side:
+  - the Tsar's break with Austria;
+  - Suvorov's plan and the road that ended at Altdorf;
+  - Korsakov's dispositions and his escape to the Rhine;
+  - the council in the Muotta valley.
+
+  It replaces the study's statement that no Russian account was read.
+
+- **Eckmühl.** Petre's _Napoleon and the Archduke Charles_ (pp. 39, 106–107, 144, 167–195) gives:
+  - Piré's ride and the night orders;
+  - the single road from Landshut;
+  - the charge on the Bettelberg;
+  - the storm of Regensburg;
+  - his verdict on the bulletin.
+
+  Marbot's first volume (pp. 371–382) gives an aide-de-camp's view of the cuirassiers in Eckmühl village, the moonlit cavalry fight and the ramp into Regensburg's ditch.
+
+- **Badajoz 1812.** Three new sources:
+  - Jones's _Journals of Sieges_, vol. I (pp. 144, 212–218), gives the engineers' observations on the ditch, the breaches and the escalades.
+  - Napier's fourth volume (pp. 425–433) gives the night at the breaches, San Vicente, the surrender and the losses.
+  - Kincaid's memoir (pp. 96–104) gives a Rifles officer's view from the glacis and of the sack.
+- **Burgos 1812.** Jones (pp. 330–337) gives the casualty return, Wellington's despatch of 26 October and the engineers' account of why the attack failed. Napier's fifth volume (pp. 262–264, 278–279, 292–295) gives the five enclosures, the garrison, the fifth assault and the retreat across the bridge.
+- **Berezina.** Three sources already in the Russian studies:
+  - Marbot's second volume (pp. 309–324) gives Borisov, the ford and the empty bridges on the night of the 27th.
+  - Ségur's second volume (pp. 262–284) gives the pontoniers, the Russian withdrawal from Studianka and the fighting of the 28th.
+  - Wilson (pp. 319–336) gives Berthier's orders, Chichagov's strength and Kutuzov's order, Partouneaux's division and the burning of the bridges.
+- **Imprints checked.** The Internet Archive's record for Napier's fifth volume gives John Murray, 1828. The title page reads Thomas and William Boone, 1836, and the source record follows the title page.
